@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "category": "JavaScript",
+        "question": "What does JSON stand for?",
+        "options": [
+            "JavaScript Object Notation",
+            "Java Standard Object Name",
+            "JavaScript Online Network",
+            "Java Serialised Object Name"
+        ],
+        "correct": 0,
+        "explanation": "JSON = JavaScript Object Notation. It's a lightweight data interchange format defined in RFC 8259."
+    },
+    {
+        "id": 2,
+        "category": "JavaScript",
+        "question": "Which method is used to convert a JSON string into a JavaScript object?",
+        "options": [
+            "JSON.stringify()",
+            "JSON.parse()",
+            "JSON.convert()",
+            "JSON.toObject()"
+        ],
+        "correct": 1,
+        "explanation": "JSON.parse() parses a JSON string and returns the corresponding JavaScript object. JSON.stringify() does the opposite."
+    },
+    {
+        "id": 3,
+        "category": "JavaScript",
+        "question": "What is a closure in JavaScript?",
+        "options": [
+            "A function that returns another function",
+            "A function that has access to variables from its outer scope even after the outer function has returned",
+            "A way to close a browser tab",
+            "A type of JavaScript class"
+        ],
+        "correct": 1,
+        "explanation": "A closure is a function that 'remembers' its lexical scope even when the function is executed outside that scope."
+    },
+    {
+        "id": 4,
+        "category": "JavaScript",
+        "question": "Which of the following is NOT a valid JSON value type?",
+        "options": [
+            "String",
+            "Number",
+            "Undefined",
+            "Boolean"
+        ],
+        "correct": 2,
+        "explanation": "JSON supports strings, numbers, booleans, null, objects, and arrays. 'Undefined' is not a valid JSON value type."
+    },
+    {
+        "id": 5,
+        "category": "JavaScript",
+        "question": "What does the 'async' keyword do in JavaScript?",
+        "options": [
+            "Makes a function run faster",
+            "Ensures a function always returns a Promise",
+            "Prevents a function from being called multiple times",
+            "Makes a function run in a separate thread"
+        ],
+        "correct": 1,
+        "explanation": "The 'async' keyword declares an asynchronous function that always returns a Promise. It allows using 'await' inside the function."
+    },
+    {
+        "id": 6,
+        "category": "JavaScript",
+        "question": "Which array method creates a new array with the results of calling a function on every element?",
+        "options": [
+            "forEach()",
+            "map()",
+            "filter()",
+            "reduce()"
+        ],
+        "correct": 1,
+        "explanation": "map() creates a new array by applying a function to each element."
+    },
+    {
+        "id": 7,
+        "category": "CSS",
+        "question": "What does CSS stand for?",
+        "options": [
+            "Cascading Style Sheets",
+            "Creative Style System",
+            "Computer Style Syntax",
+            "Colorful Style Sheets"
+        ],
+        "correct": 0,
+        "explanation": "CSS stands for Cascading Style Sheets. It's used to describe how HTML elements should be displayed."
+    },
+    {
+    "id": 8,
+    "category": "Programming",
+    "question": "What is the purpose of a 'for' loop in programming?",
+    "options": [
+        "To repeat a block of code multiple times",
+        "To declare a new variable",
+        "To check if a condition is true or false",
+        "To create a new function"
+    ],
+    "correct": 0,
+    "explanation": "A 'for' loop is used to execute a block of code repeatedly, typically for a specific number of times based on a condition."
+    },
+    {
+        "id": 9,
+        "category": "Programming",
+        "question": "What is an API?",
+        "options": [
+            "Application Programming Interface",
+            "Advanced Program Integration",
+            "Automated Protocol Interface",
+            "Application Process Interpreter"
+        ],
+        "correct": 0,
+        "explanation": "API stands for Application Programming Interface. It's a set of rules that allows different software applications to communicate."
+    },
+    {
+        "id": 10,
+        "category": "Data",
+        "question": "What is the difference between SQL and NoSQL databases?",
+        "options": [
+            "SQL uses tables with fixed schema; NoSQL uses flexible document structures",
+            "SQL is faster than NoSQL",
+            "NoSQL is only for small applications",
+            "There is no difference"
+        ],
+        "correct": 0,
+        "explanation": "SQL databases use structured tables with predefined schemas. NoSQL databases use flexible document structures like JSON."
+    }
+]
