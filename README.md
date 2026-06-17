@@ -2,7 +2,8 @@
 
 An interactive, timer-based quiz application that loads questions from a JSON file. Features shuffled questions and options, a 15-minute timer, and real-time feedback on answers.
 
-![Quiz App Screenshot](https://via.placeholder.com/800x400?text=Quiz+App+Screenshot)
+The link to the website:
+https://quiz-app-pink-three-14.vercel.app/
 
 ## ✨ Features
 
